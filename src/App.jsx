@@ -7,7 +7,6 @@ import NotFound from './NotFound';
 import Blog from './Blog';
 import Article from './Article';
 import About from './About';
-import Privacy from './Privacy';
 
 export default function App() {
   const router = createBrowserRouter([
@@ -19,10 +18,7 @@ export default function App() {
           index: true,
           element: <Home />
         },
-         {
-          path: "home/:slug",
-          element: <Privacy />
-        },
+       
         {
           path: "blog",
           element: <Blog />
